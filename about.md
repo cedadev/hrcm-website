@@ -1,3 +1,12 @@
+---
+date: 2026-10-24 13:44:49
+description: "About the High-Resolution Climate Modelling group"
+layout: base_hrcm
+full_width: true
+order: 0
+permalink: /about/
+title: About
+---
 
 ### About HRCM
 
@@ -5,7 +14,7 @@ The **High-Resolution Climate Modelling (HRCM) programme** brings together clima
 
 By increasing model resolution, HRCM research aims to represent atmospheric and oceanic processes in greater detail, improve the simulation of regional climate and extreme weather, and better understand how these processes may change in a warming climate.
 
-Find out more about our [research](/research/), the people involved in the programme on our [People page](/people/), and our [publications](/publications/).
+Find out more about our [research](/research/), the [people](/people/) involved, and our [publications](/publications/).
 
 #### Why high-resolution climate modelling?
 
