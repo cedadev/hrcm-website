@@ -16,6 +16,10 @@ HRCM's research shows that finer resolution helps capture the small-scale proces
 
 Explore HRCM's [**publications**](https://hrcm.ceda.ac.uk/publications/), [**data**](https://hrcm.ceda.ac.uk/data/), and [**software**](https://hrcm.ceda.ac.uk/software/) to discover more.
 
+<h4>Mesoscale and synoptic-scale phenomena in a 10-km global simulation</h4>
+
+<video src="{{ site.baseurl }}/assets/media/uploads/videos/u-dz876_pr_globe_195009_trim.mp4" height="500" controls></video>
+
 <p><img alt="N96" height="300" src="{{ site.baseurl }}/assets/media/uploads/Figures/n96_topo.png" title="N96"></p>
 
 <p><img alt="N512" height="300" src="{{ site.baseurl }}/assets/media/uploads/Figures/n512_topo.png" title="N512"></p>
