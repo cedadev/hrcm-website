@@ -27,11 +27,9 @@ HRCM research addresses a range of questions about the climate system, including
 - **Ocean–atmosphere interactions:** understanding how the ocean and atmosphere influence one another and contribute to climate variability.
 - **Regional climate and future change:** assessing how climate processes and extreme events may respond to a changing climate.
 
-Together, these themes help evaluate the capabilities and limitations of high-resolution climate models and the information they can provide about future climate.
+Together, these themes help evaluate the capabilities and limitations of high-resolution climate models and the information they can provide about future climate. (See the full list of [HRCM research themes](/research/research-themes/).)
 
-See the full list of [HRCM research themes](/research/research-themes/).
-
-<!-- Need to replace the existing N96/N512 model-resolution images. -->
+<video src="{{ site.baseurl }}/assets/media/uploads/videos/u-dz876_pr_globe_195009_trim.mp4" height="500" controls></video>
 
 #### HRCM research and model development
 
