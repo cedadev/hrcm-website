@@ -9,13 +9,13 @@ Find out more about our [research](/research/), the people involved in the progr
 
 #### Why high-resolution climate modelling?
 
-Many important climate processes occur at relatively small spatial scales. These include tropical cyclones, intense rainfall, atmospheric circulation features and interactions between the atmosphere and ocean.
-
-Global climate models with finer resolution can represent more of these features explicitly and provide greater detail about how they develop and interact. This offers opportunities to improve the simulation of regional climate and extreme events, and to investigate processes that are difficult to represent in lower-resolution models.
-
-Higher resolution does not, by itself, guarantee more accurate simulations. Model biases, the representation of physical processes and interactions between the atmosphere and ocean remain important. HRCM research investigates these challenges alongside the benefits of increasing model resolution.
+Many important climate processes occur at relatively small spatial scales. These include tropical cyclones, intense rainfall, atmospheric circulation features and interactions between the atmosphere and ocean. Global climate models with finer resolution can represent more of these features explicitly and provide greater detail about how they develop and interact. This offers opportunities to improve the simulation of regional climate and extreme events, and to investigate processes that are difficult to represent in lower-resolution models. In addition to higher resolution, HRCM research investigates the challenges of model biases, the representation of physical processes, and interactions between the atmosphere and ocean.
 
 Explore our [research themes](/research/research-themes/) for introductions to some of the climate processes and scientific questions underpinning this work.
+
+#### Mesoscale and synoptic-scale phenomena in a 10-km global simulation
+
+<video src="/assets/media/uploads/videos/u-dz876_pr_globe_195009_trim.mp4" height="500" controls=""></video>
 
 #### Research themes
 
@@ -27,39 +27,19 @@ HRCM research addresses a range of questions about the climate system, including
 - **Ocean–atmosphere interactions:** understanding how the ocean and atmosphere influence one another and contribute to climate variability.
 - **Regional climate and future change:** assessing how climate processes and extreme events may respond to a changing climate.
 
-Together, these themes help evaluate the capabilities and limitations of high-resolution climate models and the information they can provide about future climate. (See the full list of [HRCM research themes](/research/research-themes/).)
-
-<video src="{{ site.baseurl }}/assets/media/uploads/videos/u-dz876_pr_globe_195009_trim.mp4" height="500" controls></video>
-
 #### HRCM research and model development
 
-HRCM builds on a history of collaborative work using global climate models at increasingly high resolutions. Research has included the **HiGEM** and **UPSCALE** projects, contributions to **PRIMAVERA**, and work associated with **HighResMIP**, part of the sixth phase of the Coupled Model Intercomparison Project (CMIP6).
+HRCM builds on a history of collaborative work using global climate models at increasingly high resolutions. Research has included the **HiGEM** and **UPSCALE** projects, contributions to **PRIMAVERA**, and work associated with **HighResMIP**, part of the 6th and 7th phases of the Coupled Model Intercomparison Project (CMIP6 & CMIP7). These activities have helped develop and evaluate high-resolution modelling approaches, investigate the representation of important climate processes and support international comparisons of climate simulations. The programme continues to contribute to research on high-resolution and kilometre-scale global climate modelling.
 
-These activities have helped develop and evaluate high-resolution modelling approaches, investigate the representation of important climate processes and support international comparisons of climate simulations.
+#### Partners
 
-The programme continues to contribute to research on high-resolution and kilometre-scale global climate modelling.
+<p><img alt="Met Office Hadley Centre" height=90 src="{{ site.baseurl }}/assets/media/uploads/Logos/hadley_centre_logo_small.jpg"></p>
 
-Find out more about the programme's [research projects](/research/projects/) and browse the resulting [publications](/publications/).
+The Met Office Hadley Centre is one of the world's foremost climate change research centres, and the UK's primary source of climate change information. Our aim is to provide climate science and services to people and organisations, so they can make better decisions to stay safe and thrive. We do this by working with partners around the globe, carrying out world leading research to monitor changes in the climate, understand and determine the cause of these changes, develop state-of-the-art computer models for climate predictions and projections, serve the needs of UK government, and develop services with end-users. Since our foundation in 1990, the Met Office Hadley Centre has been recognised as a global partner of choice for climate science and services. Hadley Centre scientists have contributed to all Assessment Reports by the Intergovernmental Panel on Climate Change (IPCC) and produced more than 2,200 scientific peer-reviewed articles since 1990. <strong><a href="http://www.metoffice.gov.uk/climate-guide/science/science-behind-climate-change/hadley">Find out more &rarr;</a></strong>
+  
+<p><img alt="NCAS" height=80 src="{{ site.baseurl }}/assets/media/uploads/Logos/ncas_logo_small.jpg"></p>
 
-#### Our partners
-
-HRCM brings together expertise in climate science, atmospheric and ocean modelling, and the development and analysis of global climate simulations.
-
-The collaboration includes:
-
-**National Centre for Atmospheric Science (NCAS)**
-
-NCAS is a UK research centre that supports atmospheric science through research, facilities and scientific expertise. Its work contributes to understanding the atmosphere and its role in the Earth system.
-
-**University of Reading**
-
-The University of Reading contributes research expertise in climate science, atmospheric processes and climate modelling. Its involvement supports the development and scientific analysis of high-resolution climate simulations.
-
-**Met Office**
-
-The Met Office is the UK's national meteorological service. Its Hadley Centre conducts climate research and develops climate models used to investigate climate variability and change, and to support climate prediction and projections.
-
-Meet the scientists and collaborators involved in HRCM on our [People page](/people/).
+The National Centre for Atmospheric Science is a world leader in atmospheric science. We carry out research programmes on climate change, atmospheric composition, air quality, high-impact weather, and technologies for observing and modelling the atmosphere. We provide scientific facilities for researchers across the UK to enable coordinated, national-scale atmospheric science. These include a world-leading research aircraft, ground-based instrumentation pool, access to computer models and facilities for storing, accessing and analysing data. We provide the UK academic community with national capability in atmospheric science, and communicate knowledge for the benefit of scientists, policy-makers, and the public. <strong><a href="https://www.ncas.ac.uk/">Find out more &rarr;</a></strong>
 
 #### Explore HRCM
 
