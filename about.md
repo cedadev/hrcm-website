@@ -1,6 +1,6 @@
 ---
 date: 2026-10-24 13:44:49
-description: "About the High-Resolution Climate Modelling group"
+description: "About High-Resolution Climate Modelling"
 layout: base_hrcm
 full_width: true
 order: 0
@@ -10,17 +10,17 @@ title: About
 
 The **High-Resolution Climate Modelling (HRCM) programme** brings together climate scientists from the National Centre for Atmospheric Science (NCAS), the University of Reading and the Met Office to advance the understanding and prediction of the climate system using high-resolution global climate models. By increasing model resolution, HRCM research aims to represent atmospheric and oceanic processes in greater detail, improve the simulation of extreme weather and climate variability across scales, and better understand how these processes may change in a warming climate.
 
-Find out more about our [research](/research/), the [people](/people/) involved, and our [publications](/publications/).
+Find out more about our [**research**](/research/), the [**people**](/people/) involved, and our [**publications**](/publications/).
 
 <p>&nbsp;</p>
 #### Why high-resolution climate modelling?
 
 Many important climate processes occur at relatively small spatial scales. These include tropical cyclones, intense rainfall, atmospheric circulation features and interactions between the atmosphere and ocean. Global climate models with finer resolution can represent more of these features explicitly and provide greater detail about how they develop and interact. This offers opportunities to improve the simulation of regional climate and extreme events, and to investigate processes that are difficult to represent in lower-resolution models. In addition to higher resolution, HRCM research investigates the challenges of model biases, the representation of physical processes, and interactions between the atmosphere and ocean.
 
-Explore our [research themes](/research/research-themes/) for introductions to some of the climate processes and scientific questions underpinning this work.
+Explore [**research themes**](/research/research-themes/) for introductions to the weather and climate processes and scientific questions underpinning our work.
 
 <p>&nbsp;</p>
-#### Mesoscale and synoptic-scale phenomena in a 10-km global simulation
+#### Mesoscale and synoptic-scale phenomena in a multi-decadal 10-km global simulation
 
 <video src="/assets/media/uploads/videos/u-dz876_pr_globe_195009_trim.mp4" height="500" controls=""></video>
 
